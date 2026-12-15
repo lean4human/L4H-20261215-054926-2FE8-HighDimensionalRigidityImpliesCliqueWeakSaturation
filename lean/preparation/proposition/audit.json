@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The complete simplex tests the smallest order since it already equals the complete final graph.",
+      "clause": "higher-dimensional-converse",
+      "conclusion": "The conjectured implication has clique completion as its conclusion with no probabilistic or generic-only substitute.",
+      "definitions": "The two placement predicates use algebraically independent rational coordinates and affine independence on every small subset respectively.",
+      "dependencies": "The example without minimality is planar and cannot refute any instance satisfying these hypotheses.",
+      "hypotheses": "The edge count and the generic full-rank condition give minimal rigidity and the stronger hypothesis concerns all general-position placements.",
+      "nonvacuity": "Complete simplices are minimally rigid and have general-position realizations by using the origin and coordinate vectors.",
+      "quantifiers": "The universal dimension starts at three and the graph order starts at one greater than the ambient dimension.",
+      "scope_and_credit": "The conjecture immediately after Theorem 1.5 is due to Dubin and Peled and excludes the already proved planar case.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "4712908d24474f133ce7f72f807d14057b36b9c79ae0c2fe08ac1c283eb1161b",
+  "repository": "lean4human/L4H-20261215-054926-2FE8-HighDimensionalRigidityImpliesCliqueWeakSaturation",
+  "reviewer_operation": "site-review-g0ae4U9yZHyACdGcbr2QDHcT4ZG4gntFq94W1PsX5U0",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The universal dimension starts at three and the graph order starts at one greater than the ambient dimension. The conjectured implication has clique completion as its conclusion with no probabilistic or generic-only substitute. The example without minimality is planar and cannot refute any instance satisfying these hypotheses. The conjecture immediately after Theorem 1.5 is due to Dubin and Peled and excludes the already proved planar case.",
+  "source_digest": "577add8cc15660d96c7e355dee6d02bbb4d55221c22445f8706248a713fc31f6",
+  "target_id": "proposition"
+}
