@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "fe5d2cbdb339c9053dc0b9b762d692529c41a9edb83cfcf1f84600cf1874644a",
-      "source": {
-        "revision": "76ab0b577a284c45528edb0e79010acbe9a23554",
-        "path": "README.md",
-        "sha256": "577add8cc15660d96c7e355dee6d02bbb4d55221c22445f8706248a713fc31f6",
-        "authors": [
-          "Oren Dubin",
-          "Yuval Peled"
-        ],
-        "locator": "Introduction, page four, conjecture immediately after Theorem 1.5",
-        "prior_credit": "Dubin and Peled pose the higher dimensional conjecture after proving the planar case."
-      },
       "reading": {
         "en": {
           "statement": "Suppose the rigidity matrix also has rank $m$ for every realization in general position, meaning every set of at most $d+1$ vertices has affinely independent images. Must it be possible to add all missing edges one at a time so that each new edge completes a new copy of $K_{d+2}$?",
@@ -36,7 +23,44 @@
           "title": "高维极小刚性图的团弱饱和猜想",
           "value": "此题在极小边数条件下，询问卡莱的刚性结论在高维是否有逆命题。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "At n=d+1 the edge count forces completeness and zero additions suffice. The planar theorem lies outside d at least three.",
+        "correspondence": {
+          "conclusion": "Suppose the rigidity matrix also has rank $m$ for every realization in general position, meaning every set of at most $d+1$ vertices has affinely independent images. Must it be possible to add all missing edges one at a time so that each new edge completes a new copy of $K_{d+2}$?",
+          "correspondence": "Increasing endpoint pairs index each edge once. The new clique contains both endpoints of the absent edge. Reflexive transitive closure ends at the complete graph.",
+          "definitions": "Let $d\\ge 3$ and $n\\ge d+1$ be integers. For a simple graph $G$ on $n$ vertices put $m=dn-\\binom{d+1}{2}$. The rigidity matrix of a realization $p$ in $\\mathbb R^d$ has one row per edge $vw$, with blocks $p(v)-p(w)$ at $v$ and $p(w)-p(v)$ at $w$, and zeros elsewhere. Assume $G$ has $m$ edges and this matrix has rank $m$ whenever all coordinates of $p$ are algebraically independent over $\\mathbb Q$.",
+          "hypotheses": "Require both the generic rank with the minimal edge count and full rank at every general-position placement.",
+          "reviewer": "site-review-g0ae4U9yZHyACdGcbr2QDHcT4ZG4gntFq94W1PsX5U0",
+          "scope": "Introduction, page four, conjecture immediately after Theorem 1.5",
+          "source_statement": "We conjecture that for every d ≥ 3, a minimally d-rigid graph on at least d + 1\nvertices is Kd+2-weakly saturated whenever every general-position realization in Rd is\ninfinitesimally rigid."
+        },
+        "dependencies": "SimpleGraph adjacency, Matrix.rank over the real numbers, affine independence, algebraic independence and reflexive transitive closure.",
+        "domains": "Finite labelled simple graphs, real coordinate placements and dimensions at least three.",
+        "evidence": {
+          "audit_sha256": "cedd0c5831fee9786ef21d658dff8d6f19a8edb084d5fba2ba1b947edf34f964",
+          "owner_pull_request": 1,
+          "proposal_sha256": "4712908d24474f133ce7f72f807d14057b36b9c79ae0c2fe08ac1c283eb1161b"
+        },
+        "nonvacuity": "A simplex on d+1 vertices is minimally rigid and each affinely independent placement has full rigidity rank.",
+        "preparer": "site-publication-76ab0b577a284c45528edb0e79010acbe9a23554",
+        "reviewer": "site-review-g0ae4U9yZHyACdGcbr2QDHcT4ZG4gntFq94W1PsX5U0",
+        "source_sha256": "577add8cc15660d96c7e355dee6d02bbb4d55221c22445f8706248a713fc31f6",
+        "target_digest": "fe5d2cbdb339c9053dc0b9b762d692529c41a9edb83cfcf1f84600cf1874644a"
+      },
+      "source": {
+        "authors": [
+          "Oren Dubin",
+          "Yuval Peled"
+        ],
+        "locator": "Introduction, page four, conjecture immediately after Theorem 1.5",
+        "path": "README.md",
+        "prior_credit": "Dubin and Peled pose the higher dimensional conjecture after proving the planar case.",
+        "revision": "76ab0b577a284c45528edb0e79010acbe9a23554",
+        "sha256": "577add8cc15660d96c7e355dee6d02bbb4d55221c22445f8706248a713fc31f6"
+      },
+      "state": "ready",
+      "target_digest": "fe5d2cbdb339c9053dc0b9b762d692529c41a9edb83cfcf1f84600cf1874644a"
     }
   }
 }
