@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-054926-2FE8-HighDimensionalRigidityImpliesCliqueWeakSaturation",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "fe5d2cbdb339c9053dc0b9b762d692529c41a9edb83cfcf1f84600cf1874644a",
+      "source": {
+        "revision": "76ab0b577a284c45528edb0e79010acbe9a23554",
+        "path": "README.md",
+        "sha256": "577add8cc15660d96c7e355dee6d02bbb4d55221c22445f8706248a713fc31f6",
+        "authors": [
+          "Oren Dubin",
+          "Yuval Peled"
+        ],
+        "locator": "Introduction, page four, conjecture immediately after Theorem 1.5",
+        "prior_credit": "Dubin and Peled pose the higher dimensional conjecture after proving the planar case."
+      },
+      "reading": {
+        "en": {
+          "statement": "Suppose the rigidity matrix also has rank $m$ for every realization in general position, meaning every set of at most $d+1$ vertices has affinely independent images. Must it be possible to add all missing edges one at a time so that each new edge completes a new copy of $K_{d+2}$?",
+          "title": "Weak saturation of minimally rigid graphs in higher dimensions",
+          "value": "This asks for a higher dimensional converse to the rigidity implication of Kalai under the minimal edge count."
+        },
+        "zh": {
+          "statement": "若每个一般位置实现的刚性矩阵也都有秩 $m$，即只要任意至多 $d+1$ 个顶点的像仿射无关就有此秩，能否逐条补齐所有缺边，使每次加入的边都形成一个新的 $K_{d+2}$？",
+          "title": "高维极小刚性图的团弱饱和猜想",
+          "value": "此题在极小边数条件下，询问卡莱的刚性结论在高维是否有逆命题。"
+        }
+      }
+    }
+  }
 }
